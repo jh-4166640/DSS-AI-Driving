@@ -1,0 +1,13 @@
+{
+  "anchor_lines": [
+    200,
+    250,
+    300,
+    350,
+    400,
+    450
+  ],
+  "show_anchor_lines": true,
+  "image_height": 480,
+  "format": "pixels_from_top"
+}
